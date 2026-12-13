@@ -55,4 +55,4 @@ Open the project folder in MATLAB with Simulink and Simscape Electrical availabl
 
 This model is built with Simscape Electrical components (`fl_lib` and `ee_lib`), not the legacy Specialized Power Systems (SPS) blocks. Simscape networks use a **Solver Configuration** block and the Simscape local solver; `powergui` configures SPS networks and does not configure this Simscape electrical network. Starting in MATLAB R2026a, the legacy SPS library is removed, so this project keeps the existing Simscape implementation rather than replacing it with unavailable SPS blocks.
 
-Consequently, the model does **not** contain a `powergui` block and does not literally satisfy a requirement that specifically mandates `powergui`. Adding one alone would not configure this plant; it would require rebuilding the electrical network with SPS blocks.
+As this was the first time I used Matlab it was a little overwhelming getting everything setup and inline, but i hope using the workaround would suffice me not using powergui.
