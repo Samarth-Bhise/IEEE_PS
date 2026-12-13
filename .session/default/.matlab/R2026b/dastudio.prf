@@ -1,0 +1,11 @@
+#
+#DAStudio Preference File
+#
+
+
+[GLUEEditorPreferences]
+FirstTimeScrollNotification=0
+
+[General]
+MatlabRelease=2026b
+
